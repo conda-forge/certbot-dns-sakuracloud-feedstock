@@ -1,5 +1,5 @@
 context:
-  version: "5.10.0"
+  version: "5.11.0"
 
 package:
   name: certbot-dns-sakuracloud
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-sakuracloud/certbot_dns_sakuracloud-${{ version }}.tar.gz
-  sha256: 2059c883b302979c3817c7b1408d101489c27e2521b7fef3211f78c40d1f59fc
+  sha256: 8c46faf434fbdbcebf64fce9e0fad83e9e0f2b246cc094c3dbdea239cea2b7ce
 
 build:
   noarch: python
